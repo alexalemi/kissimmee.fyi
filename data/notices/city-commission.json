@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T12:18:20.829727+00:00",
+  "last_updated": "2026-12-11T08:46:40.083740+00:00",
   "notices": {
     "11381716": {
       "id": 11381716,
@@ -791,7 +791,7 @@
       "pub_date_rfc822": "Thu, 12 Nov 2026 00:00:00 +0000",
       "pub_date_formatted": "November 12, 2026",
       "first_seen": "2026-11-12T14:22:00.389787+00:00",
-      "last_seen": "2026-12-10T12:18:20.829727+00:00"
+      "last_seen": "2026-12-11T08:46:40.083740+00:00"
     },
     "11744902": {
       "id": 11744902,
@@ -817,7 +817,33 @@
       "pub_date_rfc822": "Thu, 26 Nov 2026 00:00:00 +0000",
       "pub_date_formatted": "November 26, 2026",
       "first_seen": "2026-11-26T16:05:32.876086+00:00",
-      "last_seen": "2026-12-10T12:18:20.829727+00:00"
+      "last_seen": "2026-12-11T08:46:40.083740+00:00"
+    },
+    "11752424": {
+      "id": 11752424,
+      "title": "Miscellaneous Notices - Kissimmee",
+      "description": "NOTICE OF PUBLIC HEARINGS\n\n\nThe Kissimmee City Commission will hold public hearings at 6:00 p",
+      "notice_text": "NOTICE OF PUBLIC HEARINGS\n\n\nThe Kissimmee City Commission will hold public hearings at 6:00 p.m. on December 15, 2026 (first reading) and January 5, 2027 (second and final reading) in the Commission Chambers, City Hall, 101 Church St., Kissimmee, FL 34741, to consider the following ordinance:\n\n\nPROPOSED ORDINANCE NO. 26-24\n\n\nAN ORDINANCE OF THE CITY OF KISSIMMEE, FLORIDA, AMENDING AND UPDATING THE VINE STREET COMMUNITY REDEVELOPMENT PLAN FOR THE VINE STREET COMMUNITY REDEVELOPMENT AREA; REAFFIRMING THE FINDINGS OF BLIGHT PURSUANT TO SECTION 163.355, FLORIDA STATUTES; REAFFIRMING THE COMPATIBILITY AND APPLICABILITY OF THE COMMUNITY REDEVELOPMENT AREA OVERLAY (CRAO) DESIGN MANUAL AND FORM-BASED CODE; PROVIDING FOR TRANSMITTAL; PROVIDING FOR SEVERABILITY; PROVIDING FOR REPEAL OF CONFLICTING ORDINANCES; AND PROVIDING AN EFFECTIVE DATE.\n\n\nThe proposed ordinance may be inspected at the City Clerks Office on the 5th floor of City Hall. Interested parties may appear at the hearings and be heard with respect to the ordinance. Any person who decides to appeal any decision made with respect to any matter considered at these hearings will need a record of the proceedings and may need to ensure that a verbatim record is made, which includes the testimony and evidence upon which the appeal is based. Persons needing assistance to participate should contact the City Clerk at 407-518-2308 at least 48 hours before the meeting.\nDecember 10, 2026",
+      "pub_date": "2026-12-10",
+      "pdf_url": null,
+      "link": "https://floridapublicnotices.com/notices/11752424",
+      "image_url": null,
+      "thumbnail_url": null,
+      "newspaper": "Osceola News-Gazette",
+      "city": "Kissimmee",
+      "subcategory": "Miscellaneous Notices",
+      "meeting_date": null,
+      "property_address": null,
+      "zoning_change": null,
+      "reference_num": null,
+      "parcel_id": null,
+      "amendment_type": null,
+      "meeting_body_key": "city-commission",
+      "meeting_body_name": "City Commission",
+      "pub_date_rfc822": "Thu, 10 Dec 2026 00:00:00 +0000",
+      "pub_date_formatted": "December 10, 2026",
+      "first_seen": "2026-12-11T08:46:40.083740+00:00",
+      "last_seen": "2026-12-11T08:46:40.083740+00:00"
     }
   }
 }
